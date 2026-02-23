@@ -2,6 +2,8 @@
 
 An analog-themed personal expense tracking application built with PHP and MySQL. Features a clean, technical aesthetic with SVG icons and retro design elements.
 
+Just a little solo project after a while, still learning more!
+
 ## Features
 - User registration and login with currency preference
 - Add, edit, and delete expenses
