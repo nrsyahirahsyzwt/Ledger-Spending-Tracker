@@ -68,6 +68,12 @@ $monthly = is_array($monthlyData) ? $monthlyData : [
     'count' => 0, 'total' => 0, 'average' => 0, 'max' => 0, 'min' => 0
 ];
 
+$monthly['count']   = $monthly['count']   ?? 0;
+$monthly['total']   = $monthly['total']   ?? 0;
+$monthly['average'] = $monthly['average'] ?? 0;
+$monthly['max']     = $monthly['max']     ?? 0;
+$monthly['min']     = $monthly['min']     ?? 0;
+
 $categoryQuery = $conn->prepare("
     SELECT category, SUM(amount) as total
     FROM expenses 
@@ -176,8 +182,6 @@ $message = $messages[$msg] ?? '';
             <div class="card-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
                 <h2 style="margin: 0;">recent transactions</h2>
                 <div style="display: flex; gap: 10px;">
-                    <a href="add_expense.php" class="btn-small">new</a>
-                    <a href="reports.php" class="btn-small">reports</a>
                 </div>
             </div>
             

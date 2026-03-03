@@ -124,7 +124,6 @@ if (isset($_POST['delete_account'])) {
 
 $currencies = ['$', 'RM', '€', '£', '¥', 'S$'];
 
-// Set Malaysian timezone
 date_default_timezone_set('Asia/Kuala_Lumpur');
 ?>
 
